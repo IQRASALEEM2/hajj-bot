@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 150 20% 97%;
+    --foreground: 150 30% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 150 30% 10%;
+    --primary: 145 55% 32%;
+    --primary-foreground: 0 0% 100%;
+    --muted: 150 15% 92%;
+    --muted-foreground: 150 10% 45%;
+    --border: 150 15% 88%;
+    --input: 150 15% 92%;
+    --ring: 145 55% 32%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * { @apply border-border; box-sizing: border-box; }
+  html, body {
+    direction: ltr;
+    text-align: left;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}
+
+/* Urdu / Arabic RTL font — applied only to elements with dir=rtl */
+[dir="rtl"] {
+  font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', 'Segoe UI', sans-serif;
+  line-height: 2.1;
+  letter-spacing: 0;
+  text-align: right;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 4px; }
+
+/* Hide scrollbar utility */
+.scroll-hide::-webkit-scrollbar { display: none; }
+.scroll-hide { -ms-overflow-style: none; scrollbar-width: none; }

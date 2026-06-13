@@ -1,0 +1,23 @@
+=======================================================
+GEMINI KEY: YES ✓
+MODEL:      gemini-2.0-flash-lite
+CSV PATH:   /home/runner/workspace/HajjUmrah.csv | exists=True
+=======================================================
+[32mINFO[0m:     Started server process [[36m4567[0m]
+[32mINFO[0m:     Waiting for application startup.
+[32mINFO[0m:     Application startup complete.
+[32mINFO[0m:     Uvicorn running on [1mhttp://localhost:8000[0m (Press CTRL+C to quit)
+[ASK] lang=en | 'what is hajj'
+[Query] lang=en | 'what is hajj'
+✅ Catalog loaded: 551 entries from CSV
+[RAG] score=7 | query='what is hajj حج'
+[RAG] No CSV match — calling Gemini directly for lang=en
+[Gemini] 429 rate-limit — retrying in 1s (attempt 1/3)
+[Gemini] 429 rate-limit — retrying in 2s (attempt 2/3)
+[Gemini] 429 rate-limit — retrying in 4s (attempt 3/3)
+[Gemini] All retries exhausted
+[32mINFO[0m:     10.60.0.219:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[32mINFO[0m:     Shutting down
+[32mINFO[0m:     Waiting for application shutdown.
+[32mINFO[0m:     Application shutdown complete.
+[32mINFO[0m:     Finished server process [[36m4567[0m]

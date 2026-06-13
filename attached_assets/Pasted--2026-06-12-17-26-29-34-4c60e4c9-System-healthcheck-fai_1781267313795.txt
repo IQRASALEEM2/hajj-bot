@@ -1,0 +1,125 @@
+
+2026-06-12 17:26:29.34
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:29.46
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:31.27
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:32.44
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:34.30
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:34.81
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:35.27
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:36.49
+4c60e4c9
+User
+bash: line 1: gunicorn: command not found
+
+2026-06-12 17:26:36.49
+4c60e4c9
+System
+command finished with error [bash -c cd backend && gunicorn --bind=0.0.0.0:5000 --reuse-port chatbot:app]: exit status 127
+
+2026-06-12 17:26:36.64
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:37.32
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:38.02
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:39.32
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:40.20
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:41.33
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:41.45
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:41.85
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:42.96
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:43.00
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:43.07
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:44.69
+4c60e4c9
+System
+crash loop detected
+
+2026-06-12 17:26:44.78
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:45.38
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:46.38
+4c60e4c9
+System
+healthcheck failed error=healthcheck / returned status 500
+
+2026-06-12 17:26:46.72
+4c60e4c9
+System
+healthcheck failed error=h

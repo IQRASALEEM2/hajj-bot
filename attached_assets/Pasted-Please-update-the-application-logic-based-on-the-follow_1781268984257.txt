@@ -1,0 +1,24 @@
+Please update the application logic based on the following precise workflow for our Hajj and Umrah Guide chatbot. Implement this in the backend and frontend code:
+
+1. Backend Workflow & Gemini API Logic
+When a user submits a user_question, execute these steps in the backend:
+
+Step A (CSV Search): Search the local CSV file for keywords or text matching the user_question.
+
+Step B (Strict Fallback): If no matching data/resource is found in the CSV, or if the question is completely out-of-the-box, stop processing and immediately return the exact string: "please connect you muallim". Do not call the Gemini API in this case.
+
+Step C (Gemini Validation & Translation): If a matching answer is found in the CSV, send both the user_question and the csv_answer to the Gemini API using the following system prompt:
+
+Plaintext
+You are an expert Hajj and Umrah guide validator. Your job is to format the provided CSV answer for the user's question.
+1. Check if the CSV answer accurately addresses the user's question. If it does not match, output exactly: "please connect you muallim".
+2. If it matches, format the answer so it is strictly to-the-point, clear, and direct. Do not add extra conversational fluff or unnecessary explanations.
+3. Detect the language of the user's question. If the user asked in Urdu (or Roman Urdu/Hinglish) or Arabic, translate and provide the formatted answer in that exact language. If the question is in English, keep the default language as English.
+2. Frontend UI Logic (5-Line Limit & Read More)
+Keep the existing UI elements exactly the same, but apply this rule to the message display component:
+
+Line Count Check: When rendering the chatbot's response on the UI, check if the text length exceeds 5 lines.
+
+Truncation: If the text is longer than 5 lines, display only the first 5 lines naturally, and append a "Read More" button/link directly below the text.
+
+Expand Action: Clicking the "Read More" button must expand the container to display the full formatted answer seamlessly without breaking the UI layout.

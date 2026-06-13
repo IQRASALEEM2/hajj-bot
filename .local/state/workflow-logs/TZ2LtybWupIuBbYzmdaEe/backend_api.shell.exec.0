@@ -1,0 +1,51 @@
+=======================================================
+GEMINI KEY: YES ✓
+MODEL:      gemini-2.0-flash-lite
+CSV PATH:   /home/runner/workspace/HajjUmrah.csv | exists=True
+=======================================================
+📦 Response cache loaded: 8 entries
+[32mINFO[0m:     Started server process [[36m5962[0m]
+[32mINFO[0m:     Waiting for application startup.
+[32mINFO[0m:     Application startup complete.
+[32mINFO[0m:     Uvicorn running on [1mhttp://0.0.0.0:8000[0m (Press CTRL+C to quit)
+[32mINFO[0m:     127.0.0.1:46720 - "[1mGET / HTTP/1.1[0m" [32m200 OK[0m
+✅ Catalog loaded: 551 entries from CSV
+[32mINFO[0m:     127.0.0.1:46732 - "[1mGET /health HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'what is hajj'
+[Query] lang=en | 'what is hajj'
+[RAG] score=7 | query='what is hajj حج'
+[Cache] HIT for direct query
+[32mINFO[0m:     10.60.5.165:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'what is hajj'
+[Query] lang=en | 'what is hajj'
+[RAG] score=7 | query='what is hajj حج'
+[Cache] HIT for direct query
+[32mINFO[0m:     10.60.0.220:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'How to perform Sa'i?'
+[Query] lang=en | 'How to perform Sa'i?'
+[RAG] score=7 | query='How to perform Sa'i? سعی'
+[Cache] HIT for direct query
+[32mINFO[0m:     10.60.4.169:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'Can a menstruating woman do Tawaf?'
+[Query] lang=en | 'Can a menstruating woman do Tawaf?'
+[RAG] score=20 | query='Can a menstruating woman do Tawaf? عورت طواف'
+[RAG] CSV match found — sending to AI validator
+[OpenRouter] 116 chars (attempt 1)
+[32mINFO[0m:     10.60.4.170:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'what ishajj'
+[Query] lang=en | 'what ishajj'
+[RAG] score=0 | query='what ishajj'
+[RAG] No CSV match — calling AI directly for lang=en
+[OpenRouter] 1353 chars (attempt 1)
+[32mINFO[0m:     10.60.2.160:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'hajj kya ha'
+[Query] lang=en | 'hajj kya ha'
+[RAG] score=7 | query='hajj kya ha حج'
+[RAG] No CSV match — calling AI directly for lang=en
+[OpenRouter] 1200 chars (attempt 1)
+[32mINFO[0m:     10.60.4.169:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'hajj kya ha'
+[Query] lang=en | 'hajj kya ha'
+[RAG] score=7 | query='hajj kya ha حج'
+[Cache] HIT for direct query
+[32mINFO[0m:     10.60.2.160:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m

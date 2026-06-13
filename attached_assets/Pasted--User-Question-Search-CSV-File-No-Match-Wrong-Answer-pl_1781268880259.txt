@@ -1,0 +1,49 @@
+[User Question] 
+       │
+       ▼
+[Search CSV File] ──(No Match / Wrong Answer)──► ["please connect you muallim"]
+       │
+(Match Found)
+       │
+       ▼
+[Gemini API + System Prompt] 
+       │
+       ▼
+[Verify & Format Answer] 
+       │
+       ▼
+[Check Length (Max 5 Lines)] ──(Longer?)──► [Show 5 Lines + "Read More" Button]
+       │
+       ▼
+[Translate to User's Language] (English / Urdu / Arabic)
+       │
+       ▼
+[Final Output to User]
+Backend Logic Kaise Kaam Karega?
+Replit Agent ko is tarah se code configure karne ko kahein:
+
+1. CSV Search & Fallback (Step 1)
+Jab user koi sawal poochega, to code sabse pehle aapki CSV file mein keywords match karega.
+
+Agar sawal ka jawab CSV mein nahi milta, ya query bilkul out of context hai, to code aage nahi badhega aur direct display karega: "please connect you muallim".
+
+2. Gemini Verification & Language Matching (Step 2)
+Agar CSV mein jawab mil jata hai, to wo jawab aur user ka sawal dono Gemini API ke paas jayenge. Gemini ka kaam ye hoga:
+
+Accuracy Check: Wo verify karega ki CSV ka jawab user ke sawal ke mutabiq sahi hai ya nahi.
+
+Language Detection: Agar user ne Roman Urdu, Pure Urdu, ya Arabic mein sawal poocha hai, to Gemini jawab ko usi language mein translate aur format karega. Agar english mein hai, to default English hi rahegi.
+
+To-The-Point Formatting: Gemini koi idhar udhar ki baat add nahi karega, sirf Hajj aur Umrah ke asal manasik (rules) ke mutabiq direct guide line dega.
+
+3. Frontend UI Rules (Step 3)
+Aapki UI exact wahi rahegi jo pehle thi, bas usme ye conditions apply ho jayengi:
+
+5-Line Limit: Agar formatted jawab 5 lines se bada hai, to UI par sirf pehli 5 lines show hongi aur niche ek "Read More" ka button aa jayega.
+
+Full Answer View: Jab user "Read More" par click karega, to poora jawab expand ho kar samne aa jayega.
+
+Replit Agent ko Kaise Command Deni Hai?
+Aap directly Replit Agent ki chat mein ye instruction paste kar sakti hain taake wo aapka code isi mutabiq update kar de:
+
+"Please update the chatbot logic. When a user asks a question, first search the CSV file. If no match is found, immediately return 'please connect you muallim'. If a match is found, send the question and CSV answer to the Gemini API. Instruct Gemini to verify the answer, keep it strictly to-the-point for Hajj/Umrah guidance, and output it in the user's input language (English, Urdu, or Arabic). On the UI, if the response is longer than 5 lines, show a 'Read More' button to expand the full text

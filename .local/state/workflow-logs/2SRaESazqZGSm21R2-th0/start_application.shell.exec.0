@@ -1,0 +1,325 @@
+[1G[0K⠙[1G[0K
+> ziyaulharmayn-frontend@2.0.0 dev
+> vite --host 0.0.0.0 --port 5000
+
+[1G[0K⠙[1G[0K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m1150[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5000[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.24.0.2:[1m5000[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m12:29:05 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/screens/ChatScreen.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m12:29:49 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/screens/ChatScreen.tsx, /src/index.css[22m [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m12:34:29 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/screens/ChatScreen.tsx, /src/index.css[22m [33m(x3)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m12:34:29 PM[22m [31m[1m[vite][22m[39m [31mInternal server error:   [31m×[0m Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ╭─[[36;1;4m/home/runner/workspace/frontend/src/components/screens/ChatScreen.tsx:531:1[0m]
+ [2m528[0m │       `}</style>
+ [2m529[0m │     </div>
+ [2m530[0m │   );
+ [2m531[0m │ };
+     · [35;1m▲[0m
+ [2m532[0m │ 
+ [2m533[0m │ export default ChatScreen;
+     ╰────
+  [31m×[0m Expected '</', got '<eof>'
+     ╭─[[36;1;4m/home/runner/workspace/frontend/src/components/screens/ChatScreen.tsx:533:28[0m]
+ [2m531[0m │ };
+ [2m532[0m │ 
+ [2m533[0m │ export default ChatScreen;
+     ╰────
+
+
+Caused by:
+    Syntax Error[39m
+  Plugin: [35mvite:react-swc[39m
+  File: [36m/home/runner/workspace/frontend/src/components/screens/ChatScreen.tsx[39m
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m12:34:29 PM[22m [31m[1m[vite][22m[39m [31mInternal server error:   [31m×[0m Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ╭─[[36;1;4m/home/runner/workspace/frontend/src/components/screens/ChatScreen.tsx:531:1[0m]
+ [2m528[0m │       `}</style>
+ [2m529[0m │     </div>
+ [2m530[0m │   );
+ [2m531[0m │ };
+     · [35;1m▲[0m
+ [2m532[0m │ 
+ [2m533[0m │ export default ChatScreen;
+     ╰────
+  [31m×[0m Expected '</', got '<eof>'
+     ╭─[[36;1;4m/home/runner/workspace/frontend/src/components/screens/ChatScreen.tsx:533:28[0m]
+ [2m531[0m │ };
+ [2m532[0m │ 
+ [2m533[0m │ export default ChatScreen;
+     ╰────
+
+
+Caused by:
+    Syntax Error[39m
+  Plugin: [35mvite:react-swc[39m
+  File: [36m/home/runner/workspace/frontend/src/components/screens/ChatScreen.tsx[39m
+   [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m12:34:54 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/screens/ChatScreen.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m12:34:54 PM[22m [31m[1m[vite][22m[39m [31mInternal server error:   [31m×[0m Expected ',', got '{'
+     ╭─[[36;1;4m/home/runner/workspace/frontend/src/components/screens/ChatScreen.tsx:530:1[0m]
+ [2m527[0m │         @keyframes zh_pulse  { 0%,100%{opacity:1} 50%{opacity:.3} }
+ [2m528[0m │       `}</style>
+ [2m529[0m │       </div>{/* end main area */}
+ [2m530[0m │     </div>{/* end outer row */}
+     · [35;1m          ─[0m
+ [2m531[0m │   );
+ [2m532[0m │ };
+     ╰────
+
+
+Caused by:
+    Syntax Error[39m
+  Plugin: [35mvite:react-swc[39m
+  File: [36m/home/runner/workspace/frontend/src/components/screens/ChatScreen.tsx[39m
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m12:34:54 PM[22m [31m[1m[vite][22m[39m [31mInternal server error:   [31m×[0m Expected ',', got '{'
+     ╭─[[36;1;4m/home/runner/workspace/frontend/src/components/screens/ChatScreen.tsx:530:1[0m]
+ [2m527[0m │         @keyframes zh_pulse  { 0%,100%{opacity:1} 50%{opacity:.3} }
+ [2m528[0m │       `}</style>
+ [2m529[0m │       </div>{/* end main area */}
+ [2m530[0m │     </div>{/* end outer row */}
+     · [35;1m          ─[0m
+ [2m531[0m │   );
+ [2m532[0m │ };
+     ╰────
+
+
+Caused by:
+    Syntax Error[39m
+  Plugin: [35mvite:react-swc[39m
+  File: [36m/home/runner/workspace/frontend/src/components/screens/ChatScreen.tsx[39m
+   [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m12:35:14 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/screens/ChatScreen.tsx, /src/index.css[22m

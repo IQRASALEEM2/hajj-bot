@@ -1,0 +1,30 @@
+=======================================================
+OPENROUTER: YES ✓
+MODEL:      meta-llama/llama-3.1-8b-instruct
+CSV PATH:   /home/runner/workspace/HajjUmrah.csv | exists=True
+=======================================================
+📦 Response cache loaded: 11 entries
+[32mINFO[0m:     Started server process [[36m360[0m]
+[32mINFO[0m:     Waiting for application startup.
+[32mINFO[0m:     Application startup complete.
+[32mINFO[0m:     Uvicorn running on [1mhttp://0.0.0.0:8000[0m (Press CTRL+C to quit)
+[32mINFO[0m:     127.0.0.1:58746 - "[1mGET / HTTP/1.1[0m" [32m200 OK[0m
+[32mINFO[0m:     127.0.0.1:58748 - "[1mGET /assets/index-DQxi4k0D.css HTTP/1.1[0m" [32m200 OK[0m
+[32mINFO[0m:     127.0.0.1:58750 - "[1mGET /assets/index-CjwTxwDr.js HTTP/1.1[0m" [32m200 OK[0m
+[32mINFO[0m:     127.0.0.1:58750 - "[1mGET /favicon.svg HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'what is hajj'
+[Query] lang=en | 'what is hajj'
+✅ Catalog loaded: 551 entries from CSV
+[RAG] score=7 | query='what is hajj حج'
+[Cache] HIT for direct query
+[32mINFO[0m:     10.60.0.250:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'hajj kya ha'
+[Query] lang=en | 'hajj kya ha'
+[RAG] score=7 | query='hajj kya ha حج'
+[Cache] HIT for direct query
+[32mINFO[0m:     10.60.2.182:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'What are the obligations of Hajj?'
+[Query] lang=en | 'What are the obligations of Hajj?'
+[RAG] score=7 | query='What are the obligations of Hajj? حج'
+[Cache] HIT for direct query
+[32mINFO[0m:     10.60.2.184:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m

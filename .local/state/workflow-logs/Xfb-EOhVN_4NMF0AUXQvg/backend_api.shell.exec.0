@@ -1,0 +1,86 @@
+=======================================================
+GEMINI KEY: YES ✓
+MODEL:      gemini-2.0-flash-lite
+CSV PATH:   /home/runner/workspace/HajjUmrah.csv | exists=True
+=======================================================
+📦 Response cache loaded: 0 entries
+[32mINFO[0m:     Started server process [[36m5485[0m]
+[32mINFO[0m:     Waiting for application startup.
+[32mINFO[0m:     Application startup complete.
+[32mINFO[0m:     Uvicorn running on [1mhttp://localhost:8000[0m (Press CTRL+C to quit)
+[ASK] lang=en | 'what is hajj'
+[Query] lang=en | 'what is hajj'
+✅ Catalog loaded: 551 entries from CSV
+[RAG] score=7 | query='what is hajj حج'
+[RAG] No CSV match — calling AI directly for lang=en
+[OpenRouter] 1526 chars (attempt 1)
+[32mINFO[0m:     127.0.0.1:54154 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'what is hajj'
+[Query] lang=en | 'what is hajj'
+[RAG] score=7 | query='what is hajj حج'
+[Cache] HIT for direct query
+[32mINFO[0m:     10.60.4.170:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'Complete method of Umrah?'
+[Query] lang=en | 'Complete method of Umrah?'
+[RAG] score=10 | query='Complete method of Umrah? عمرہ'
+[RAG] CSV match found — sending to AI validator
+[OpenRouter] 531 chars (attempt 1)
+[32mINFO[0m:     10.60.0.220:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'what is hajj'
+[Query] lang=en | 'what is hajj'
+[RAG] score=7 | query='what is hajj حج'
+[Cache] HIT for direct query
+[32mINFO[0m:     10.60.4.170:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'What to do on 10 Dhul Hijja?'
+[32mINFO[0m:     10.60.4.169:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'How to perform Sa'i?'
+[Query] lang=en | 'How to perform Sa'i?'
+[RAG] score=7 | query='How to perform Sa'i? سعی'
+[RAG] No CSV match — calling AI directly for lang=en
+[OpenRouter] 1130 chars (attempt 1)
+[32mINFO[0m:     10.60.3.208:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'What are the pillars of Hajj?'
+[Query] lang=en | 'What are the pillars of Hajj?'
+[RAG] score=15 | query='What are the pillars of Hajj? ارکان حج'
+[RAG] CSV match found — sending to AI validator
+[OpenRouter] 279 chars (attempt 1)
+[32mINFO[0m:     10.60.0.220:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'What are the obligations of Hajj?'
+[Query] lang=en | 'What are the obligations of Hajj?'
+[RAG] score=7 | query='What are the obligations of Hajj? حج'
+[RAG] No CSV match — calling AI directly for lang=en
+[OpenRouter] 1004 chars (attempt 1)
+[32mINFO[0m:     10.60.3.208:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'What are the obligations of Hajj?'
+[Query] lang=en | 'What are the obligations of Hajj?'
+[RAG] score=7 | query='What are the obligations of Hajj? حج'
+[Cache] HIT for direct query
+[32mINFO[0m:     10.60.4.170:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=ur | 'حج سے کیا مراد ہے؟'
+[Query] lang=ur | 'حج سے کیا مراد ہے؟'
+[RAG] score=15 | query='حج سے کیا مراد ہے؟'
+[RAG] CSV match found — sending to AI validator
+[OpenRouter] 250 chars (attempt 1)
+[32mINFO[0m:     10.60.0.220:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'main kon hoon'
+[Query] lang=en | 'main kon hoon'
+[RAG] score=0 | query='main kon hoon'
+[RAG] No CSV match — calling AI directly for lang=en
+[OpenRouter] 89 chars (attempt 1)
+[32mINFO[0m:     10.60.0.220:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=en | 'nawaz shreff kon ha'
+[Query] lang=en | 'nawaz shreff kon ha'
+[RAG] score=0 | query='nawaz shreff kon ha'
+[RAG] No CSV match — calling AI directly for lang=en
+[OpenRouter] 28 chars (attempt 1)
+[32mINFO[0m:     10.60.5.165:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[ASK] lang=ar | 'مَا هُوَ الْمَقْصُودُ بِالْحَجِّ؟'
+[Query] lang=ar | 'مَا هُوَ الْمَقْصُودُ بِالْحَجِّ؟'
+[RAG] score=4 | query='مَا هُوَ الْمَقْصُودُ بِالْحَجِّ؟'
+[RAG] No CSV match — calling AI directly for lang=ar
+[OpenRouter] 131 chars (attempt 1)
+[32mINFO[0m:     10.60.5.165:0 - "[1mPOST /ask HTTP/1.1[0m" [32m200 OK[0m
+[32mINFO[0m:     Shutting down
+[32mINFO[0m:     Waiting for application shutdown.
+[32mINFO[0m:     Application shutdown complete.
+[32mINFO[0m:     Finished server process [[36m5485[0m]
